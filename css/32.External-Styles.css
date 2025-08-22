@@ -1,0 +1,133 @@
+ body{
+    background-color: darkslategrey;
+    border-color: lavender;
+    background-image: url("../img/monkey.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+
+ }  
+ 
+
+h1{
+    color: brown;
+    font-family: monospace;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px black;
+    border-style:groove;
+    border-color: aliceblue;
+}
+
+/*When hover will display p*/
+div:hover p{
+    display: block;
+}
+
+p{
+    color: bisque;
+    font-family: sans-serif;
+    font-style: italic;
+    text-align: center;
+    border: solid;
+}
+
+p.a{
+    color: cyan;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15pt;
+    /*Different between content*/
+    padding: 15px;
+    /*Space between content*/
+    margin: 20px;
+    border: solid;
+}
+
+#p1{
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p.hover{
+    display: none;
+    color:blue;
+    font-family: sans-serif;
+}
+
+a{
+    color: aqua;
+}
+
+a:link{
+    color: crimson;
+}
+
+a:visited{
+    color: darkorange;
+}
+
+a:hover{background-color: black;}
+
+a:focus{ outline: 2px solid gainsboro;}
+
+a.active { color: darkred;}
+/*test*/
+ul{
+    color: white;
+}
+
+ol{
+    color: white;
+}
+
+ul, ol{
+    margin: 15px;
+    padding: 0px 0px 0px 50px;
+    border: solid;
+}
+
+ul.a{list-style-type: circle; text-align: center;}
+ul.b{list-style-type: square;text-align: center;}
+ol.c{list-style-type: upper-roman;text-align: center;}
+ol.d{list-style-type: lower-alpha;text-align: center;}
+
+table{
+    border-collapse: collapse;
+    color: cyan;
+}
+
+th, td{
+    border-bottom: 1px solid rgb(94, 94, 94);
+}
+
+tr:hover{
+    background-color: aqua;
+    color: black;
+}
+
+tr:nth-child(even){
+    background-color: burlywood;
+}
+
+th{
+    background-color: darkolivegreen;
+    color: white;
+}
+
+button{
+    background-color: darkkhaki;
+    color: black;
+    border: 1px;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    font-size: xx-large;
+    padding: 5px 10px;
+}
+
+button:hover{
+    background-color: antiquewhite;
+    color: red;
+    box-shadow: 2px 2px 4px white;
+}

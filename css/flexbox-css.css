@@ -1,0 +1,25 @@
+.flexcontainer{
+    display: flex;
+    background-color: whitesmoke;
+    background-image: url(../img/cow-9668453_1280.jpg);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    background-attachment: scroll;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 20px 0px 20px 0px;
+    /*padding: 200px;*/
+    justify-content: center;
+
+}
+
+.flexcontainer>div {
+    background-color: yellow;
+    margin: 10px;
+    padding: 10px;
+    font-size: 30px;
+    border: solid red;
+    border-width: 1px;
+    box-shadow: 3px 3px 3px black;
+}
